@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luca Vecchiato — Progetti</title>
+<meta name="description" content="Portfolio di progetti di Luca Vecchiato — sviluppo web, basi di dati, data mining e analisi di reti sociali.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio</div>
+    <h1 class="name">Luca Vecchiato</h1>
+    <p class="lede">
+      Laurea Triennale in Informatica, curriculum Data Science, presso l'Università Ca' Foscari Venezia
+      (conseguimento previsto ottobre 2026). Una raccolta dei progetti principali sviluppati durante il
+      percorso universitario — applicazioni web full-stack, basi di dati, machine learning e analisi di reti sociali.
+    </p>
+    <div class="head-links">
+      <div><span class="head-label">Email:</span> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lucavecchiato.2003@gmail.com" target="_blank" rel="noopener">lucavecchiato.2003@gmail.com</a></div>
+      <div><span class="head-label">Curriculum:</span> <a href="cv.html">visualizza il CV</a></div>
+    </div>
+  </div>
+</header>
+
+<nav class="cat-nav">
+  <div class="wrap cat-nav-inner">
+    <a href="#universitari" class="cat-link cat-1">Università</a>
+    <a href="#personali" class="cat-link cat-2">Progetti Personali</a>
+    <a href="#pubblicazioni" class="cat-link cat-3">Pubblicazioni &amp; Applicazioni</a>
+  </div>
+</nav>
+
+<main>
+<div class="tabs-viewport" id="tabsViewport">
+<div class="tabs-track" id="tabsTrack">
+
+  <section id="universitari" class="cat-section cat-section-1 tab-panel">
+    <div class="wrap">
+      <h2 class="cat-heading">Università</h2>
+      <div class="uni-links">
+        <a href="esami.html" class="uni-link">Piano di studi</a>
+        <span class="uni-link uni-link-placeholder">Tesi — disponibile al termine degli studi (ottobre 2026)</span>
+      </div>
+    </div>
+
+    <div class="wrap accordion-wrap">
+
+      <!-- 01 — TAW: SkyTravel -->
+      <details class="project" id="taw">
+        <summary>
+          <div class="summary-row">
+            <span class="project-index">01</span>
+            <div class="summary-main">
+              <h3 class="project-title">Sito Aeroporto</h3>
+              <div class="stack">
+                <span>Angular</span><span>Node.js</span><span>Express</span><span>TypeScript</span>
+                <span>MongoDB</span><span>Docker</span><span>JWT</span><span>GitHub</span>
+              </div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </div>
+        </summary>
+
+        <div class="project-content">
+          <div class="project-body">
+            <p>
+              Applicazione web per la ricerca e prenotazione di voli, il progetto principale del corso di
+              <strong>Tecnologie e Applicazioni Web</strong>. Il frontend Angular offre ricerca voli con filtri
+              (tratta, data, ordinamento per prezzo/durata/scali), selezione del posto, checkout con generazione
+              di biglietti PDF e QR code, e un'area personale per consultare i biglietti acquistati.
+            </p>
+            <p>
+              Il backend Node.js/Express espone un'API REST autenticata via JWT per gestire voli, rotte,
+              aeromobili, aeroporti, compagnie aeree e utenti, con MongoDB come persistenza. Include inoltre un
+              flusso dedicato di onboarding e gestione flotta per le compagnie aeree e un pannello di
+              amministrazione. L'intero stack — frontend, backend e database — è orchestrato con Docker Compose
+              e versionato su GitHub.
+            </p>
+          </div>
+
+          <div class="project-meta">
+            <div><span class="label">Ruolo</span><span class="value">Sviluppo individuale</span></div>
+            <div><span class="label">Periodo</span><span class="value">2026</span></div>
+            <div><span class="label">Deploy</span><span class="value">Locale via Docker Compose</span></div>
+          </div>
+
+          <div class="shots">
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/taw/home.png" alt="Home page di SkyTravel con form di ricerca voli e destinazioni più acquistate" loading="lazy">
+              <figcaption class="shot-caption">Home — ricerca voli</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/taw/search-results.png" alt="Risultati di ricerca voli Venezia-Parigi ordinati per prezzo" loading="lazy">
+              <figcaption class="shot-caption">Risultati di ricerca</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/taw/my-tickets.png" alt="Pagina I miei biglietti con l'elenco dei voli acquistati" loading="lazy">
+              <figcaption class="shot-caption">Area personale — biglietti</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/taw/login.png" alt="Pagina di login di SkyTravel" loading="lazy">
+              <figcaption class="shot-caption">Login</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+
+      <!-- 02 — Shoe Store -->
+      <details class="project" id="shoestore">
+        <summary>
+          <div class="summary-row">
+            <span class="project-index">02</span>
+            <div class="summary-main">
+              <h3 class="project-title">Negozio Scarpe Online</h3>
+              <div class="stack">
+                <span>Python</span><span>Flask</span><span>PostgreSQL</span><span>SQL</span>
+                <span>JavaScript</span><span>HTML</span><span>GitHub</span>
+              </div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </div>
+        </summary>
+
+        <div class="project-content">
+          <div class="project-body">
+            <p>
+              Piattaforma e-commerce sviluppata per il corso di <strong>Basi di Dati</strong>, con un focus
+              particolare sulla progettazione dello schema relazionale (prodotti, categorie, taglie, ordini,
+              recensioni, dati venditore) e sulle query SQL di gestione. Gli utenti possono sfogliare il
+              catalogo, filtrare i prodotti per categoria/taglia/colore/prezzo, aggiungerli al carrello,
+              completare l'ordine e lasciare recensioni.
+            </p>
+            <p>
+              È presente anche un percorso venditore, con gestione dei prodotti in vendita, dati aziendali
+              (ragione sociale, partita IVA) e visualizzazione degli ordini ricevuti, oltre a un pannello di
+              amministrazione per la gestione di utenti, prodotti e ordini della piattaforma.
+            </p>
+          </div>
+
+          <div class="project-meta">
+            <div><span class="label">Ruolo</span><span class="value">Sviluppo individuale</span></div>
+            <div><span class="label">Periodo</span><span class="value">2025</span></div>
+            <div><span class="label">Deploy</span><span class="value">Locale, Flask + PostgreSQL</span></div>
+          </div>
+
+          <div class="shots">
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/shoestore/catalog.png" alt="Catalogo prodotti di Shoe Store con filtri per categoria, taglia e prezzo" loading="lazy">
+              <figcaption class="shot-caption">Catalogo prodotti</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/shoestore/product-detail.png" alt="Pagina di dettaglio prodotto con selezione taglia e recensioni" loading="lazy">
+              <figcaption class="shot-caption">Dettaglio prodotto</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/shoestore/login.png" alt="Pagina di login di Shoe Store" loading="lazy">
+              <figcaption class="shot-caption">Login</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+
+      <!-- 03 — Tennis prediction -->
+      <details class="project" id="tennis">
+        <summary>
+          <div class="summary-row">
+            <span class="project-index">03</span>
+            <div class="summary-main">
+              <h3 class="project-title">Previsione Risultati Tennis</h3>
+              <div class="stack">
+                <span>Python</span><span>pandas</span><span>scikit-learn</span><span>XGBoost</span>
+                <span>SHAP</span><span>Jupyter</span>
+              </div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </div>
+        </summary>
+
+        <div class="project-content">
+          <div class="project-body">
+            <p>
+              Modello predittivo per stimare il vincitore di un match ATP a partire da sole informazioni
+              pre-match (ranking, Elo, storico, superficie), costruito su un dataset reale: i dati
+              tennis-data.co.uk dal 2017 al 2025 (22.174 match dopo la pulizia). Particolare attenzione è
+              dedicata a evitare il <em>data leakage</em>, sia strutturale (randomizzazione p1/p2 per evitare
+              la regola banale "vince la prima colonna") sia temporale (split cronologico train/validation/test
+              e feature calcolate scorrendo i match in ordine di data).
+            </p>
+            <p>
+              Sono stati confrontati Logistic Regression, Random Forest e XGBoost su due feature set (con e
+              senza quote di mercato), con tuning degli iperparametri via <code>RandomizedSearchCV</code> su
+              <code>TimeSeriesSplit</code>. Il modello migliore (XGBoost, senza quote) raggiunge il
+              <strong>64,6%</strong> di accuracy sul test 2025, contro il 64,3% della baseline basata sul solo
+              ranking ATP — un miglioramento modesto ma robusto, coerente con l'analisi SHAP che conferma Elo e
+              ranking come segnali dominanti rispetto a forma, H2H e fatica.
+            </p>
+          </div>
+
+          <div class="project-meta">
+            <div><span class="label">Ruolo</span><span class="value">Sviluppo individuale</span></div>
+            <div><span class="label">Periodo</span><span class="value">2026</span></div>
+            <div><span class="label">Dataset</span><span class="value">22.174 match ATP, 2017–2025</span></div>
+          </div>
+
+          <div class="shots">
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/tennis/accuracy-breakdown.png" alt="Grafici di accuracy per superficie, categoria di torneo e turno" loading="lazy">
+              <figcaption class="shot-caption">Accuracy per contesto (superficie / torneo / turno)</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/tennis/accuracy-elo-gap.png" alt="Grafico di accuracy per fascia di differenza Elo tra i due giocatori" loading="lazy">
+              <figcaption class="shot-caption">Accuracy per equilibrio del match</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/tennis/calibration.png" alt="Curva di calibrazione del modello XGBoost" loading="lazy">
+              <figcaption class="shot-caption">Curva di calibrazione</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+
+      <!-- 04 — SNA -->
+      <details class="project" id="sna">
+        <summary>
+          <div class="summary-row">
+            <span class="project-index">04</span>
+            <div class="summary-main">
+              <h3 class="project-title">Analisi Social Media</h3>
+              <div class="stack">
+                <span>Python</span><span>pandas</span><span>R</span><span>R Markdown</span>
+              </div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </div>
+        </summary>
+
+        <div class="project-content">
+          <div class="project-body">
+            <p>
+              Progetto per il corso di <strong>Social Network Analysis</strong>, su un dataset reale relativo
+              all'uso dei social media: omofilia nelle preferenze su piattaforme come TikTok e Instagram,
+              relazione tra ore di utilizzo e fascia d'età, e correlazioni tra utilizzo dei social e indicatori
+              di benessere mentale per età e genere.
+            </p>
+            <p>
+              L'analisi combina script Python (pandas) per l'elaborazione e la visualizzazione dei dati con uno
+              script R dedicato alla costruzione e analisi del grafo di rete, prodotto come report R Markdown.
+            </p>
+          </div>
+
+          <div class="project-meta">
+            <div><span class="label">Ruolo</span><span class="value">Progetto di gruppo</span></div>
+            <div><span class="label">Periodo</span><span class="value">2026</span></div>
+          </div>
+
+          <div class="shots">
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/sna/omofilia-g.png" alt="Grafico di omofilia sui social media" loading="lazy">
+              <figcaption class="shot-caption">Analisi di omofilia</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/sna/omofilia-z.png" alt="Secondo grafico di omofilia sui social media" loading="lazy">
+              <figcaption class="shot-caption">Analisi di omofilia (dettaglio)</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+
+      <!-- 05 — ToolTrip -->
+      <details class="project" id="tooltrip">
+        <summary>
+          <div class="summary-row">
+            <span class="project-index">05</span>
+            <div class="summary-main">
+              <h3 class="project-title">App Condivisione Oggetti</h3>
+              <div class="stack">
+                <span>Android Studio</span><span>Java</span><span>Firebase</span><span>GitHub</span>
+              </div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </div>
+        </summary>
+
+        <div class="project-content">
+          <div class="project-body">
+            <p>
+              App Android sviluppata in gruppo per il corso di <strong>Ingegneria del Software</strong>, pensata
+              per condividere strumenti e oggetti tra utenti per un periodo di tempo determinato, evitando di
+              doverli acquistare. Gli utenti creano un profilo, caricano gli oggetti da condividere con categoria
+              e disponibilità, cercano e filtrano oggetti condivisi da altri, e lasciano recensioni su quelli
+              presi in prestito.
+            </p>
+            <p>
+              È presente anche un sistema di gruppi: gli utenti possono creare o unirsi a gruppi di condivisione
+              per vedere solo gli oggetti condivisi al loro interno, con una chat integrata per comunicare. Il
+              backend si appoggia interamente su Firebase (autenticazione, database, notifiche push).
+            </p>
+          </div>
+
+          <div class="project-meta">
+            <div><span class="label">Ruolo</span><span class="value">Progetto di gruppo</span></div>
+            <div><span class="label">Periodo</span><span class="value">2025</span></div>
+            <div><span class="label">Piattaforma</span><span class="value">Android</span></div>
+          </div>
+
+          <div class="shots">
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/tooltrip/splash.png" alt="Schermata di avvio di ToolTrip con il logo dell'app" loading="lazy">
+              <figcaption class="shot-caption">Avvio</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/tooltrip/create-tool.png" alt="Form per la creazione di un nuovo oggetto da condividere" loading="lazy">
+              <figcaption class="shot-caption">Crea nuovo tool</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/tooltrip/groups.png" alt="Schermata di gestione dei gruppi di condivisione" loading="lazy">
+              <figcaption class="shot-caption">Gruppi</figcaption>
+            </figure>
+            <figure class="shot-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <img src="assets/tooltrip/profile.png" alt="Schermata del profilo utente" loading="lazy">
+              <figcaption class="shot-caption">Profilo</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+
+      <!-- 06 — tree-->
+      <details class="project" id="trie">
+        <summary>
+          <div class="summary-row">
+            <span class="project-index">06</span>
+            <div class="summary-main">
+              <h3 class="project-title">Libreria Dati Tree(C++)</h3>
+              <div class="stack">
+                <span>C++</span><span>Generic Programming</span><span>Template</span>
+              </div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </div>
+        </summary>
+
+        <div class="project-content">
+          <div class="project-body">
+            <p>
+              Progetto di programmazione generica in C++: un <code>trie&lt;T&gt;</code> templato, con nodi
+              pesati e ricerca per prefisso (<code>operator[]</code> su una sequenza di elementi), estrazione
+              della foglia di peso massimo, e due famiglie di iteratori custom — sui nodi e sulle foglie —
+              conformi alle convenzioni degli iteratori STL (<code>forward_iterator_tag</code>). Il contenitore
+              <code>bag&lt;T&gt;</code> di supporto mantiene i figli di ogni nodo ordinati.
+            </p>
+            <p>
+              La struttura supporta parsing e serializzazione da/verso stream (<code>operator&gt;&gt;</code> /
+              <code>operator&lt;&lt;</code>), oltre a operazioni di unione tra treee compressione dei cammini.
+            </p>
+          </div>
+
+          <div class="project-meta">
+            <div><span class="label">Ruolo</span><span class="value">Sviluppo individuale</span></div>
+            <div><span class="label">Periodo</span><span class="value">2024</span></div>
+          </div>
+
+          <div class="shots single">
+            <figure class="shot-frame code-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <pre><code>template &lt;typename T&gt;
+struct trie
+{
+    /* ricerca per prefisso */
+    trie&lt;T&gt;&amp; operator[](std::vector&lt;T&gt; const&amp;);
+
+    /* foglia di peso massimo nel sotto-tree*/
+    trie&lt;T&gt;&amp; max();
+
+    /* iteratori conformi alle convenzioni STL */
+    leaf_iterator begin();
+    leaf_iterator end();
+    node_iterator root();
+
+    /* parsing / serializzazione da e verso stream */
+    friend std::istream&amp; operator&gt;&gt;(std::istream&amp;, trie&lt;T&gt;&amp;);
+    friend std::ostream&amp; operator&lt;&lt;(std::ostream&amp;, trie&lt;T&gt; const&amp;);
+
+private:
+    trie&lt;T&gt;* m_p;      // parent
+    T* m_l;             // label
+    bag&lt;trie&lt;T&gt;&gt; m_c;  // children
+    double m_w;         // weight
+};</code></pre>
+              <figcaption class="shot-caption">include/trie.hpp — interfaccia pubblica (estratto)</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+
+      <!-- 07 — Labirinto Snake -->
+      <details class="project" id="snake">
+        <summary>
+          <div class="summary-row">
+            <span class="project-index">07</span>
+            <div class="summary-main">
+              <h3 class="project-title">Labirinto Snake</h3>
+              <div class="stack">
+                <span>C</span><span>CMake</span>
+              </div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </div>
+        </summary>
+
+        <div class="project-content">
+          <div class="project-body">
+            <p>
+              Gioco da terminale in C: un personaggio ('o') deve raggiungere l'uscita di un labirinto
+              ('_') letto da input, lasciando dietro di sé una scia — un po' come uno Snake — che si allunga
+              raccogliendo i bonus ('$') incontrati lungo il percorso. Ci sono anche caselle trappola ('!') che
+              dimezzano il punteggio. Il labirinto è definito riga per riga in un file di testo, con muri,
+              spazi liberi, punto di partenza e uscita.
+            </p>
+            <p>
+              Il programma offre due modalità: <strong>SP</strong>, dove il giocatore si muove manualmente con
+              <code>WASD</code>, e <strong>AI</strong>, dove un algoritmo risolve il labirinto in autonomia —
+              muovendosi greedy verso l'uscita e facendo backtracking (marcando i vicoli ciechi) quando resta
+              bloccato — stampando ad ogni passo lo stato del labirinto e, alla fine, la sequenza di mosse
+              trovata.
+            </p>
+          </div>
+
+          <div class="project-meta">
+            <div><span class="label">Ruolo</span><span class="value">Sviluppo individuale</span></div>
+            <div><span class="label">Periodo</span><span class="value">2023</span></div>
+          </div>
+
+          <div class="shots single">
+            <figure class="shot-frame code-frame">
+              <div class="shot-chrome"><i></i><i></i><i></i></div>
+              <pre><code>1) AI
+2) SP
+########o#
+#        #
+# $$$$$ ##
+#    # $$#
+#_########
+
+[...]
+
+######## #
+#        #
+# $$$$$ ##
+#    # $$#
+#o########
+SOOOOOOOSSS</code></pre>
+              <figcaption class="shot-caption">Esecuzione reale in modalità AI — dalla partenza alla soluzione trovata</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <section id="personali" class="cat-section cat-section-2 tab-panel">
+    <div class="wrap">
+      <h2 class="cat-heading">Progetti Personali</h2>
+      <p class="cat-empty">
+        Presto qui troverai progetti personali e dimostrazioni di capacità al di fuori del percorso universitario.
+      </p>
+    </div>
+  </section>
+
+  <section id="pubblicazioni" class="cat-section cat-section-3 tab-panel">
+    <div class="wrap">
+      <h2 class="cat-heading">Pubblicazioni &amp; Applicazioni</h2>
+      <p class="cat-empty">
+        Presto qui troverai pubblicazioni, applicazioni personali e altri progetti pubblicati online.
+      </p>
+    </div>
+  </section>
+
+</div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <span>Luca Vecchiato — Portfolio progetti</span>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lucavecchiato.2003@gmail.com" target="_blank" rel="noopener">lucavecchiato.2003@gmail.com</a>
+    </div>
+    <span><a href="cv.html">Visualizza curriculum</a> · <a href="esami.html">Piano di studi</a> · Ultimo aggiornamento: luglio 2026.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var track = document.getElementById('tabsTrack');
+  var viewport = document.getElementById('tabsViewport');
+  var panels = Array.prototype.slice.call(track.children);
+  var links = Array.prototype.slice.call(document.querySelectorAll('.cat-link'));
+  var current = 0;
+
+  function setHeight() {
+    viewport.style.height = panels[current].getBoundingClientRect().height + 'px';
+  }
+
+  function goTo(index) {
+    current = index;
+    track.style.transform = 'translateX(-' + (index * (100 / panels.length)) + '%)';
+    links.forEach(function (l, i) { l.classList.toggle('active', i === index); });
+    setHeight();
+  }
+
+  links.forEach(function (link, i) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      goTo(i);
+      history.replaceState(null, '', link.getAttribute('href'));
+    });
+  });
+
+  // ricalcola l'altezza quando una tendina si apre/chiude nel pannello attivo
+  document.querySelectorAll('details.project').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (panels[current].contains(d)) setHeight();
+    });
+  });
+
+  window.addEventListener('resize', setHeight);
+  window.addEventListener('load', setHeight);
+
+  var startHash = location.hash.replace('#', '');
+  var startIndex = panels.findIndex(function (p) { return p.id === startHash; });
+  goTo(startIndex >= 0 ? startIndex : 0);
+})();
+</script>
+
+</body>
+</html>
